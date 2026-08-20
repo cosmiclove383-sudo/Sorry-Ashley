@@ -16,6 +16,8 @@ const APOLOGY_POINTS = [
 
 const canvas = document.getElementById("canvas");
 const ctx = canvas.getContext("2d");
+const characterImage = new Image();
+characterImage.src = "character.png";
 const dialogue = document.getElementById("dialogue");
 const speaker = document.getElementById("speaker");
 const dialogueText = document.getElementById("dialogueText");
@@ -240,14 +242,17 @@ function draw() {
   }
 
   // player
-  ctx.fillStyle="#fff1f6";
-  ctx.beginPath();
-  ctx.arc(player.x,player.y,player.size/2,0,Math.PI*2);
-  ctx.fill();
-  ctx.fillStyle="#ff78a8";
-  ctx.fillRect(player.x-8,player.y-3,5,5);
-  ctx.fillRect(player.x+3,player.y-3,5,5);
-  ctx.fillRect(player.x-5,player.y+6,10,3);
+const characterSize = 64;
+
+if (characterImage.complete) {
+  ctx.drawImage(
+    characterImage,
+    player.x - characterSize / 2,
+    player.y - characterSize / 2,
+    characterSize,
+    characterSize
+  );
+}
 
   // particles
   ctx.font="16px serif";
