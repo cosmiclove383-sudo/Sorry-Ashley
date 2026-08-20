@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Tiny Game For You ❤️</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="game">
+  <div id="hud">
+    <div>💗 <span id="hearts">0</span>/5</div>
+    <div id="roomName">A Tiny Game For You</div>
+  </div>
+
+  <canvas id="canvas" width="960" height="540"></canvas>
+
+  <div id="dialogue" class="hidden">
+    <div id="speaker"></div>
+    <div id="dialogueText"></div>
+    <button id="nextBtn">Continue ♥</button>
+  </div>
+
+  <div id="startScreen" class="overlay">
+    <div class="card">
+      <div class="tiny">A VERY SMALL GAME</div>
+      <h1>For You, <span id="herNameDisplay">Dyutismita</span> ♥</h1>
+      <p>I made something for you.</p>
+      <p class="muted">It won't fix everything. But I wanted to try.</p>
+      <button id="startBtn">Start Game</button>
+    </div>
+  </div>
+
+  <div id="endingScreen" class="overlay hidden">
+    <div class="card ending">
+      <div class="bigHeart">♥</div>
+      <h1>I'm Sorry.</h1>
+      <p>
+        I don't expect a little game to magically fix what happened.
+        I just wanted to put some actual effort into saying something
+        that deserves more than a quick "sorry."
+      </p>
+      <p>
+        I love you, Dyutismita, and I'm genuinely sorry for hurting you.
+        You deserved better from me. And you never have to hide how you feel
+        just to make things easier for me.
+      </p>
+      <p>
+        I know saying sorry isn't enough by itself, so I want to show you
+        that I can do better too. I'm not asking you to forget what happened.
+        I'm asking for the chance to prove, through my actions, that I can learn from it.
+      </p>
+      <div class="choice">
+        <p><strong>One last thing...</strong></p>
+        <button id="yesBtn">I forgive you ♥</button>
+        <button id="timeBtn" class="secondary">I need some time</button>
+      </div>
+      <div id="response" class="response hidden"></div>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
