@@ -264,7 +264,7 @@ function draw() {
     ctx.fillRect(15,490,250,30);
     ctx.fillStyle="#fff";
     ctx.font="13px Quicksand";
-    ctx.fillText("WASD / Arrow Keys • Walk near things",28,510);
+    ctx.fillText("WASD / Arrow Keys • Click to Pickup",28,510);
   }
 }
 
