@@ -242,7 +242,7 @@ function draw() {
   }
 
   // player
-const characterSize = 64;
+const characterSize = 86;
 
 if (characterImage.complete) {
   ctx.drawImage(
